@@ -1,0 +1,3603 @@
+{
+ "sources": {
+  "masters": "https://www.echecs.asso.fr/Resultats.aspx?URL=Tournois/Id/70947/70947&Action=Ga",
+  "accession": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=70948",
+  "zelos": "https://www.echecs.asso.fr/FicheTournoi.aspx?Ref=70949"
+ },
+ "tournaments": [
+  {
+   "id": "masters",
+   "name": "Masters +2100",
+   "players": [
+    {
+     "rank": 1,
+     "name": "NEPOMNIACHTCHI Ian",
+     "title": "GM",
+     "elo": 2733,
+     "fed": "RUS",
+     "cat": "SenM"
+    },
+    {
+     "rank": 2,
+     "name": "TABATABAEI M. Amin",
+     "title": "GM",
+     "elo": 2714,
+     "fed": "IRI",
+     "cat": "SenM"
+    },
+    {
+     "rank": 3,
+     "name": "KOVALENKO Igor",
+     "title": "GM",
+     "elo": 2672,
+     "fed": "UKR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 4,
+     "name": "MARTIROSYAN Haik M.",
+     "title": "GM",
+     "elo": 2651,
+     "fed": "ARM",
+     "cat": "SenM"
+    },
+    {
+     "rank": 5,
+     "name": "SADHWANI Raunak",
+     "title": "GM",
+     "elo": 2638,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 6,
+     "name": "HOVHANNISYAN Robert",
+     "title": "GM",
+     "elo": 2629,
+     "fed": "ARM",
+     "cat": "SenM"
+    },
+    {
+     "rank": 7,
+     "name": "ANTIPOV Mikhail Al.",
+     "title": "GM",
+     "elo": 2624,
+     "fed": "USA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 8,
+     "name": "MAURIZZI Marc Andria",
+     "title": "GM",
+     "elo": 2615,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 9,
+     "name": "MOUSSARD Jules",
+     "title": "GM",
+     "elo": 2613,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 10,
+     "name": "SARGISSIAN Gabriel",
+     "title": "GM",
+     "elo": 2610,
+     "fed": "ARM",
+     "cat": "SenM"
+    },
+    {
+     "rank": 11,
+     "name": "MENDONCA Leon Luke",
+     "title": "GM",
+     "elo": 2605,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 12,
+     "name": "ADITYA MITTAL",
+     "title": "GM",
+     "elo": 2599,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 13,
+     "name": "LODICI Lorenzo",
+     "title": "GM",
+     "elo": 2599,
+     "fed": "ITA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 14,
+     "name": "SAMUNENKOV Ihor",
+     "title": "GM",
+     "elo": 2595,
+     "fed": "UKR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 15,
+     "name": "HONG Andrew",
+     "title": "GM",
+     "elo": 2592,
+     "fed": "USA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 16,
+     "name": "BHARATH SUBRAMANIYAM",
+     "title": "GM",
+     "elo": 2591,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 17,
+     "name": "DUDIN Gleb",
+     "title": "GM",
+     "elo": 2577,
+     "fed": "HUN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 18,
+     "name": "INIYAN Pa",
+     "title": "GM",
+     "elo": 2573,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 19,
+     "name": "JOBAVA Baadur",
+     "title": "GM",
+     "elo": 2572,
+     "fed": "GEO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 20,
+     "name": "SOKOLOVSKY Yahli",
+     "title": "GM",
+     "elo": 2567,
+     "fed": "ISR",
+     "cat": "JunM"
+    },
+    {
+     "rank": 21,
+     "name": "SUBELJ Jan",
+     "title": "GM",
+     "elo": 2565,
+     "fed": "SLO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 22,
+     "name": "HORVATH Dominik",
+     "title": "GM",
+     "elo": 2563,
+     "fed": "AUT",
+     "cat": "SenM"
+    },
+    {
+     "rank": 23,
+     "name": "SANAL Vahap",
+     "title": "GM",
+     "elo": 2555,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 24,
+     "name": "SEEMANN Jakub",
+     "title": "GM",
+     "elo": 2548,
+     "fed": "POL",
+     "cat": "CadM"
+    },
+    {
+     "rank": 25,
+     "name": "GUPTA Abhijeet",
+     "title": "GM",
+     "elo": 2540,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 26,
+     "name": "KANTOR Gergely",
+     "title": "GM",
+     "elo": 2537,
+     "fed": "HUN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 27,
+     "name": "KACHARAVA Nikolozi",
+     "title": "GM",
+     "elo": 2528,
+     "fed": "GEO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 28,
+     "name": "MALEK Jan",
+     "title": "GM",
+     "elo": 2528,
+     "fed": "POL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 29,
+     "name": "CARDOSO CARDOSO Jose Gabriel",
+     "title": "GM",
+     "elo": 2527,
+     "fed": "COL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 30,
+     "name": "LAURENT-PAOLI Pierre",
+     "title": "GM",
+     "elo": 2520,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 31,
+     "name": "SAMANT ADITYA S",
+     "title": "GM",
+     "elo": 2516,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 32,
+     "name": "BORUCHOVSKY Avital",
+     "title": "GM",
+     "elo": 2514,
+     "fed": "ISR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 33,
+     "name": "KLIMKOWSKI Jan",
+     "title": "GM",
+     "elo": 2514,
+     "fed": "POL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 34,
+     "name": "USKOV Artem",
+     "title": "GM",
+     "elo": 2514,
+     "fed": "FID",
+     "cat": "MinM"
+    },
+    {
+     "rank": 35,
+     "name": "BEGMURATOV Khumoyun",
+     "title": "IM",
+     "elo": 2512,
+     "fed": "UZB",
+     "cat": "MinM"
+    },
+    {
+     "rank": 36,
+     "name": "TIGLON Bryce",
+     "title": "GM",
+     "elo": 2510,
+     "fed": "USA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 37,
+     "name": "EUGENE Floryan",
+     "title": "IM",
+     "elo": 2507,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 38,
+     "name": "AJAY SANTHOSH PARVAT",
+     "title": "IM",
+     "elo": 2503,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 39,
+     "name": "KURU Atilla",
+     "title": "IM",
+     "elo": 2500,
+     "fed": "TUR",
+     "cat": "MinM"
+    },
+    {
+     "rank": 40,
+     "name": "BAZAKUTSA Svyatoslav",
+     "title": "IM",
+     "elo": 2495,
+     "fed": "UKR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 41,
+     "name": "DOTZER Lukas",
+     "title": "IM",
+     "elo": 2495,
+     "fed": "AUT",
+     "cat": "MinM"
+    },
+    {
+     "rank": 42,
+     "name": "CIESLAK Patryk",
+     "title": "IM",
+     "elo": 2494,
+     "fed": "POL",
+     "cat": "MinM"
+    },
+    {
+     "rank": 43,
+     "name": "MACIAS PINO Diego",
+     "title": "IM",
+     "elo": 2494,
+     "fed": "ESP",
+     "cat": "JunM"
+    },
+    {
+     "rank": 44,
+     "name": "ROZEN Eytan",
+     "title": "IM",
+     "elo": 2493,
+     "fed": "ISR",
+     "cat": "JunM"
+    },
+    {
+     "rank": 45,
+     "name": "DEUER Marius",
+     "title": "GM",
+     "elo": 2491,
+     "fed": "GER",
+     "cat": "CadM"
+    },
+    {
+     "rank": 46,
+     "name": "MIKHALEVSKI Victor",
+     "title": "GM",
+     "elo": 2487,
+     "fed": "ISR",
+     "cat": "SepM"
+    },
+    {
+     "rank": 47,
+     "name": "VELTEN Paul",
+     "title": "GM",
+     "elo": 2487,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 48,
+     "name": "RACZEK Krzysztof",
+     "title": "IM",
+     "elo": 2487,
+     "fed": "POL",
+     "cat": "CadM"
+    },
+    {
+     "rank": 49,
+     "name": "BOYER Mahel",
+     "title": "GM",
+     "elo": 2485,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 50,
+     "name": "KVALOY Aksel Bu",
+     "title": "GM",
+     "elo": 2483,
+     "fed": "NOR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 51,
+     "name": "GAN-ERDENE Sugar",
+     "title": "IM",
+     "elo": 2483,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 52,
+     "name": "TARHAN Adar",
+     "title": "IM",
+     "elo": 2482,
+     "fed": "TUR",
+     "cat": "JunM"
+    },
+    {
+     "rank": 53,
+     "name": "AHMAD Khagan",
+     "title": "IM",
+     "elo": 2480,
+     "fed": "AZE",
+     "cat": "MinM"
+    },
+    {
+     "rank": 54,
+     "name": "NEMEC Jachym",
+     "title": "IM",
+     "elo": 2477,
+     "fed": "CZE",
+     "cat": "CadM"
+    },
+    {
+     "rank": 55,
+     "name": "LAMAZE Simon",
+     "title": "IM",
+     "elo": 2476,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 56,
+     "name": "MOSESOV Danyil",
+     "title": "IM",
+     "elo": 2476,
+     "fed": "UKR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 57,
+     "name": "BARBOT Pierre",
+     "title": "IM",
+     "elo": 2472,
+     "fed": "SLO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 58,
+     "name": "HRBEK Stepan",
+     "title": "IM",
+     "elo": 2468,
+     "fed": "CZE",
+     "cat": "JunM"
+    },
+    {
+     "rank": 59,
+     "name": "AIZENBERG Benny",
+     "title": "IM",
+     "elo": 2466,
+     "fed": "ISR",
+     "cat": "JunM"
+    },
+    {
+     "rank": 60,
+     "name": "CHEN Qi B",
+     "title": "IM",
+     "elo": 2466,
+     "fed": "CHN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 61,
+     "name": "DRUSKA Juraj",
+     "title": "GM",
+     "elo": 2465,
+     "fed": "SVK",
+     "cat": "SenM"
+    },
+    {
+     "rank": 62,
+     "name": "POH Yu Tian",
+     "title": "IM",
+     "elo": 2461,
+     "fed": "MAS",
+     "cat": "CadM"
+    },
+    {
+     "rank": 63,
+     "name": "BACROT Alexandre",
+     "title": "",
+     "elo": 2459,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 64,
+     "name": "BOGDANOV Artyom",
+     "title": "IM",
+     "elo": 2455,
+     "fed": "KAZ",
+     "cat": "MinM"
+    },
+    {
+     "rank": 65,
+     "name": "PALCZERT Matyas",
+     "title": "FM",
+     "elo": 2451,
+     "fed": "HUN",
+     "cat": "JunM"
+    },
+    {
+     "rank": 66,
+     "name": "WALDHAUSEN GORDON Frederick",
+     "title": "IM",
+     "elo": 2450,
+     "fed": "SCO",
+     "cat": "MinM"
+    },
+    {
+     "rank": 67,
+     "name": "FATALIYEVA Ulviyya",
+     "title": "IM",
+     "elo": 2449,
+     "fed": "AZE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 68,
+     "name": "STALMACH Richard",
+     "title": "IM",
+     "elo": 2449,
+     "fed": "CZE",
+     "cat": "JunM"
+    },
+    {
+     "rank": 69,
+     "name": "PANESAR VEDANT",
+     "title": "FM",
+     "elo": 2448,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 70,
+     "name": "PARKHOV Yair",
+     "title": "GM",
+     "elo": 2445,
+     "fed": "ISR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 71,
+     "name": "SOWINSKI Pawel",
+     "title": "IM",
+     "elo": 2445,
+     "fed": "POL",
+     "cat": "MinM"
+    },
+    {
+     "rank": 72,
+     "name": "TUTISANI Noe",
+     "title": "IM",
+     "elo": 2445,
+     "fed": "GEO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 73,
+     "name": "BILGUUN Sumiya",
+     "title": "GM",
+     "elo": 2441,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 74,
+     "name": "AYUSH SHARMA",
+     "title": "IM",
+     "elo": 2440,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 75,
+     "name": "SKLOKIN-BAGIYAN Sergey",
+     "title": "IM",
+     "elo": 2440,
+     "fed": "ARM",
+     "cat": "BenM"
+    },
+    {
+     "rank": 76,
+     "name": "NARAYANAN Samrug",
+     "title": "IM",
+     "elo": 2433,
+     "fed": "USA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 77,
+     "name": "SCHNAIDER Ilan",
+     "title": "IM",
+     "elo": 2431,
+     "fed": "ARG",
+     "cat": "MinM"
+    },
+    {
+     "rank": 78,
+     "name": "BOURNEL Antoine",
+     "title": "IM",
+     "elo": 2430,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 79,
+     "name": "INJAC Teodora",
+     "title": "IM",
+     "elo": 2430,
+     "fed": "SRB",
+     "cat": "SenF"
+    },
+    {
+     "rank": 80,
+     "name": "AMARTUVSHIN Ganzorig",
+     "title": "IM",
+     "elo": 2429,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 81,
+     "name": "GOVCIYAN Pavel",
+     "title": "IM",
+     "elo": 2428,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 82,
+     "name": "ITGELT Khuyagtsogt",
+     "title": "IM",
+     "elo": 2428,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 83,
+     "name": "KHAMDAMOVA Afruza",
+     "title": "WGM",
+     "elo": 2427,
+     "fed": "UZB",
+     "cat": "CadF"
+    },
+    {
+     "rank": 84,
+     "name": "SHUBHI GUPTA",
+     "title": "WFM",
+     "elo": 2426,
+     "fed": "IND",
+     "cat": "MinF"
+    },
+    {
+     "rank": 85,
+     "name": "GARIFULLINA Leya",
+     "title": "IM",
+     "elo": 2423,
+     "fed": "FID",
+     "cat": "SenF"
+    },
+    {
+     "rank": 86,
+     "name": "ARADHYA Garg",
+     "title": "IM",
+     "elo": 2422,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 87,
+     "name": "KARACSONYI Gellert",
+     "title": "IM",
+     "elo": 2422,
+     "fed": "HUN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 88,
+     "name": "DECUIGNIERE Tom",
+     "title": "IM",
+     "elo": 2417,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 89,
+     "name": "DHRUVA THOTA",
+     "title": "IM",
+     "elo": 2411,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 90,
+     "name": "BHATTACHARYYA SOHAM",
+     "title": "",
+     "elo": 2407,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 91,
+     "name": "SALIMOVA Nurgyul",
+     "title": "IM",
+     "elo": 2404,
+     "fed": "BUL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 92,
+     "name": "VALLEE Louis",
+     "title": "FM",
+     "elo": 2401,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 93,
+     "name": "KIOLBASA Oliwia",
+     "title": "IM",
+     "elo": 2397,
+     "fed": "POL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 94,
+     "name": "KANOV Nikola",
+     "title": "IM",
+     "elo": 2395,
+     "fed": "BUL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 95,
+     "name": "BRZEZINA Piotr",
+     "title": "FM",
+     "elo": 2394,
+     "fed": "POL",
+     "cat": "MinM"
+    },
+    {
+     "rank": 96,
+     "name": "BELKAID Sohan",
+     "title": "FM",
+     "elo": 2393,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 97,
+     "name": "PEREA FRUET Lorenzo",
+     "title": "IM",
+     "elo": 2392,
+     "fed": "ESP",
+     "cat": "CadM"
+    },
+    {
+     "rank": 98,
+     "name": "ROEBERS Eline",
+     "title": "IM",
+     "elo": 2392,
+     "fed": "NED",
+     "cat": "JunF"
+    },
+    {
+     "rank": 99,
+     "name": "BAASANSUREN Erdene",
+     "title": "IM",
+     "elo": 2389,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 100,
+     "name": "XIE Felix",
+     "title": "IM",
+     "elo": 2389,
+     "fed": "NZL",
+     "cat": "CadM"
+    },
+    {
+     "rank": 101,
+     "name": "VANTIKA AGRAWAL",
+     "title": "IM",
+     "elo": 2388,
+     "fed": "IND",
+     "cat": "SenF"
+    },
+    {
+     "rank": 102,
+     "name": "CHINGUUN Sumiya",
+     "title": "IM",
+     "elo": 2386,
+     "fed": "MGL",
+     "cat": "SenM"
+    },
+    {
+     "rank": 103,
+     "name": "SRIHARI L",
+     "title": "IM",
+     "elo": 2386,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 104,
+     "name": "SHERMAN Raem",
+     "title": "FM",
+     "elo": 2385,
+     "fed": "ISR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 105,
+     "name": "ADVIK AMIT AGRAWAL",
+     "title": "FM",
+     "elo": 2382,
+     "fed": "IND",
+     "cat": "PupM"
+    },
+    {
+     "rank": 106,
+     "name": "SYDYKOV Bayastan",
+     "title": "FM",
+     "elo": 2378,
+     "fed": "KGZ",
+     "cat": "MinM"
+    },
+    {
+     "rank": 107,
+     "name": "BEYDULLAYEVA Govhar",
+     "title": "WGM",
+     "elo": 2374,
+     "fed": "AZE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 108,
+     "name": "MILLIET Sophie",
+     "title": "IM",
+     "elo": 2373,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 109,
+     "name": "SANKET CHAKRAVARTY",
+     "title": "IM",
+     "elo": 2373,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 110,
+     "name": "ROHIT S",
+     "title": "FM",
+     "elo": 2372,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 111,
+     "name": "MAMMADZADA Gunay",
+     "title": "IM",
+     "elo": 2371,
+     "fed": "AZE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 112,
+     "name": "KLEK Hanna Marie",
+     "title": "WGM",
+     "elo": 2369,
+     "fed": "GER",
+     "cat": "SenF"
+    },
+    {
+     "rank": 113,
+     "name": "FISKAAEN Martin Holten",
+     "title": "FM",
+     "elo": 2368,
+     "fed": "NOR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 114,
+     "name": "JACOBSEN Mikkel Manosri",
+     "title": "FM",
+     "elo": 2366,
+     "fed": "DEN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 115,
+     "name": "WAGH SUYOG",
+     "title": "IM",
+     "elo": 2365,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 116,
+     "name": "BHAGAT KUSH",
+     "title": "FM",
+     "elo": 2362,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 117,
+     "name": "CHYZY Jakub",
+     "title": "FM",
+     "elo": 2361,
+     "fed": "POL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 118,
+     "name": "SARGSYAN Anna M.",
+     "title": "IM",
+     "elo": 2360,
+     "fed": "USA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 119,
+     "name": "SIVANANDAN Bodhana",
+     "title": "FM",
+     "elo": 2359,
+     "fed": "ENG",
+     "cat": "PupF"
+    },
+    {
+     "rank": 120,
+     "name": "KELEBERDA Tymur",
+     "title": "IM",
+     "elo": 2358,
+     "fed": "CAN",
+     "cat": "JunM"
+    },
+    {
+     "rank": 121,
+     "name": "BALAJAYEVA Khanim",
+     "title": "IM",
+     "elo": 2356,
+     "fed": "AZE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 122,
+     "name": "DEFROMONT Benjamin",
+     "title": "IM",
+     "elo": 2355,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 123,
+     "name": "DI NICOLANTONIO Lucas",
+     "title": "IM",
+     "elo": 2355,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 124,
+     "name": "MOMPEL FERRUZ Xavier",
+     "title": "FM",
+     "elo": 2352,
+     "fed": "GEQ",
+     "cat": "MinM"
+    },
+    {
+     "rank": 125,
+     "name": "SAHIB SINGH",
+     "title": "IM",
+     "elo": 2350,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 126,
+     "name": "GARV GAUR",
+     "title": "FM",
+     "elo": 2347,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 127,
+     "name": "PADMINI Rout",
+     "title": "IM",
+     "elo": 2341,
+     "fed": "IND",
+     "cat": "SenF"
+    },
+    {
+     "rank": 128,
+     "name": "AARAV SINHA",
+     "title": "FM",
+     "elo": 2341,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 129,
+     "name": "GUNAWARDHANA Devindya Oshini",
+     "title": "WIM",
+     "elo": 2340,
+     "fed": "SRI",
+     "cat": "BenF"
+    },
+    {
+     "rank": 130,
+     "name": "VAN DAEL Siem",
+     "title": "FM",
+     "elo": 2336,
+     "fed": "NED",
+     "cat": "SenM"
+    },
+    {
+     "rank": 131,
+     "name": "PANDA SAMBIT",
+     "title": "IM",
+     "elo": 2333,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 132,
+     "name": "MUNGUNTUUL Batkhuyag",
+     "title": "IM",
+     "elo": 2329,
+     "fed": "MGL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 133,
+     "name": "OMONOVA Umida",
+     "title": "WGM",
+     "elo": 2328,
+     "fed": "UZB",
+     "cat": "JunF"
+    },
+    {
+     "rank": 134,
+     "name": "MUNGUNZUL Bat-Erdene",
+     "title": "WIM",
+     "elo": 2328,
+     "fed": "MGL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 135,
+     "name": "KEJNA Piotr",
+     "title": "FM",
+     "elo": 2328,
+     "fed": "POL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 136,
+     "name": "ZIENKIEWICZ Jan",
+     "title": "FM",
+     "elo": 2327,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 137,
+     "name": "GUT Lionel",
+     "title": "",
+     "elo": 2327,
+     "fed": "SUI",
+     "cat": "CadM"
+    },
+    {
+     "rank": 138,
+     "name": "CASSAM-CHENAI Antoine",
+     "title": "FM",
+     "elo": 2325,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 139,
+     "name": "ADHARSH K",
+     "title": "FM",
+     "elo": 2324,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 140,
+     "name": "NOY Eyal",
+     "title": "FM",
+     "elo": 2324,
+     "fed": "ISR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 141,
+     "name": "RUIZ BUENDIA Miguel",
+     "title": "FM",
+     "elo": 2324,
+     "fed": "ESP",
+     "cat": "SenM"
+    },
+    {
+     "rank": 142,
+     "name": "RAKSHITTA RAVI",
+     "title": "WGM",
+     "elo": 2321,
+     "fed": "IND",
+     "cat": "SenF"
+    },
+    {
+     "rank": 143,
+     "name": "GELAS Christophe",
+     "title": "FM",
+     "elo": 2321,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 144,
+     "name": "ULZIIKHISHIG KHISHIG",
+     "title": "IM",
+     "elo": 2319,
+     "fed": "MGL",
+     "cat": "JunM"
+    },
+    {
+     "rank": 145,
+     "name": "RAMOUTAR Alan-Safar",
+     "title": "IM",
+     "elo": 2318,
+     "fed": "TTO",
+     "cat": "SenM"
+    },
+    {
+     "rank": 146,
+     "name": "MAHIR TANEJA",
+     "title": "FM",
+     "elo": 2318,
+     "fed": "IND",
+     "cat": "BenM"
+    },
+    {
+     "rank": 147,
+     "name": "KAZARIAN Anna-Maja",
+     "title": "FM",
+     "elo": 2317,
+     "fed": "NED",
+     "cat": "SenF"
+    },
+    {
+     "rank": 148,
+     "name": "UNAT Can Haktan",
+     "title": "FM",
+     "elo": 2316,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 149,
+     "name": "KAVUTSKIY Kostya",
+     "title": "IM",
+     "elo": 2315,
+     "fed": "USA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 150,
+     "name": "AARAV SARBALIA",
+     "title": "FM",
+     "elo": 2312,
+     "fed": "IND",
+     "cat": "BenM"
+    },
+    {
+     "rank": 151,
+     "name": "MANI Sarbartho",
+     "title": "FM",
+     "elo": 2311,
+     "fed": "IND",
+     "cat": "PouM"
+    },
+    {
+     "rank": 152,
+     "name": "PRIANSH DAS",
+     "title": "FM",
+     "elo": 2311,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 153,
+     "name": "CLERY Nicolas",
+     "title": "IM",
+     "elo": 2308,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 154,
+     "name": "LA BARBERA Manfredi",
+     "title": "",
+     "elo": 2304,
+     "fed": "ITA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 155,
+     "name": "CITAK Selim",
+     "title": "IM",
+     "elo": 2303,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 156,
+     "name": "HOLLAN Martin",
+     "title": "FM",
+     "elo": 2303,
+     "fed": "CZE",
+     "cat": "SenM"
+    },
+    {
+     "rank": 157,
+     "name": "TULLIEZ Andre",
+     "title": "FM",
+     "elo": 2303,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 158,
+     "name": "GEBUS Mathis",
+     "title": "FM",
+     "elo": 2301,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 159,
+     "name": "NIELSEN Andre",
+     "title": "FM",
+     "elo": 2300,
+     "fed": "NOR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 160,
+     "name": "YOHAN YADAV TARALA",
+     "title": "FM",
+     "elo": 2300,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 161,
+     "name": "GROT Blazej",
+     "title": "FM",
+     "elo": 2299,
+     "fed": "POL",
+     "cat": "CadM"
+    },
+    {
+     "rank": 162,
+     "name": "PAK Alexander",
+     "title": "",
+     "elo": 2299,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 163,
+     "name": "POTAWAD ANIRUDHHA",
+     "title": "FM",
+     "elo": 2297,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 164,
+     "name": "VAN FOREEST Machteld",
+     "title": "FM",
+     "elo": 2294,
+     "fed": "NED",
+     "cat": "JunF"
+    },
+    {
+     "rank": 165,
+     "name": "JAGREET MISRA",
+     "title": "",
+     "elo": 2293,
+     "fed": "IND",
+     "cat": "BenM"
+    },
+    {
+     "rank": 166,
+     "name": "MELILLO Lucius",
+     "title": "FM",
+     "elo": 2292,
+     "fed": "USA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 167,
+     "name": "DE CARVALHO MASSABO Raphael",
+     "title": "",
+     "elo": 2290,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 168,
+     "name": "JAROCKA Liwia",
+     "title": "FM",
+     "elo": 2288,
+     "fed": "POL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 169,
+     "name": "ARCELIN Gael",
+     "title": "FM",
+     "elo": 2283,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 170,
+     "name": "DAESCHLER Florian",
+     "title": "FM",
+     "elo": 2283,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 171,
+     "name": "LLARI Marc",
+     "title": "FM",
+     "elo": 2283,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 172,
+     "name": "SPRENGER DE LA IGLES Yevgeni",
+     "title": "",
+     "elo": 2283,
+     "fed": "ESP",
+     "cat": "CadM"
+    },
+    {
+     "rank": 173,
+     "name": "LUONG PHUONG HANH",
+     "title": "WGM",
+     "elo": 2282,
+     "fed": "VIE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 174,
+     "name": "KARIMOVA Guldona",
+     "title": "WIM",
+     "elo": 2282,
+     "fed": "UZB",
+     "cat": "JunF"
+    },
+    {
+     "rank": 175,
+     "name": "BAYASGALAN Khishigbaatar",
+     "title": "",
+     "elo": 2280,
+     "fed": "MGL",
+     "cat": "JunF"
+    },
+    {
+     "rank": 176,
+     "name": "SHAH JEET",
+     "title": "",
+     "elo": 2279,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 177,
+     "name": "OUELLET Maili-Jade",
+     "title": "WGM",
+     "elo": 2278,
+     "fed": "CAN",
+     "cat": "SenF"
+    },
+    {
+     "rank": 178,
+     "name": "YOGANATHAN Sakithyan",
+     "title": "FM",
+     "elo": 2277,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 179,
+     "name": "GARRIGUE Julian",
+     "title": "FM",
+     "elo": 2275,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 180,
+     "name": "MAHITOSH DEY",
+     "title": "FM",
+     "elo": 2274,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 181,
+     "name": "YU Zechen",
+     "title": "FM",
+     "elo": 2273,
+     "fed": "CHN",
+     "cat": "PupM"
+    },
+    {
+     "rank": 182,
+     "name": "MADULAREA David",
+     "title": "FM",
+     "elo": 2266,
+     "fed": "NED",
+     "cat": "CadM"
+    },
+    {
+     "rank": 183,
+     "name": "SAHITHI VARSHINI M",
+     "title": "FM",
+     "elo": 2264,
+     "fed": "IND",
+     "cat": "JunF"
+    },
+    {
+     "rank": 184,
+     "name": "BORNE Felix",
+     "title": "FM",
+     "elo": 2263,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 185,
+     "name": "LESUEUR Gabriel",
+     "title": "FM",
+     "elo": 2261,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 186,
+     "name": "YAKUBBAEVA Nilufar",
+     "title": "WGM",
+     "elo": 2259,
+     "fed": "UZB",
+     "cat": "SenF"
+    },
+    {
+     "rank": 187,
+     "name": "LOFTGAARD Mikkel Vinh",
+     "title": "FM",
+     "elo": 2257,
+     "fed": "DEN",
+     "cat": "JunM"
+    },
+    {
+     "rank": 188,
+     "name": "VINCENTI Leonardo",
+     "title": "FM",
+     "elo": 2257,
+     "fed": "ITA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 189,
+     "name": "FULGENTINI Edoardo",
+     "title": "",
+     "elo": 2257,
+     "fed": "ITA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 190,
+     "name": "ERNST Luca",
+     "title": "FM",
+     "elo": 2256,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 191,
+     "name": "SYZDYK Samir",
+     "title": "",
+     "elo": 2256,
+     "fed": "KAZ",
+     "cat": "MinM"
+    },
+    {
+     "rank": 192,
+     "name": "SHAFER Logan C",
+     "title": "",
+     "elo": 2255,
+     "fed": "USA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 193,
+     "name": "ZHANG Haoxuan",
+     "title": "",
+     "elo": 2253,
+     "fed": "CHN",
+     "cat": "BenM"
+    },
+    {
+     "rank": 194,
+     "name": "VIHAAN KARTHIKEYA N",
+     "title": "",
+     "elo": 2252,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 195,
+     "name": "NAYAK RAJESH",
+     "title": "FM",
+     "elo": 2250,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 196,
+     "name": "FREY Fabian",
+     "title": "",
+     "elo": 2249,
+     "fed": "SUI",
+     "cat": "SenM"
+    },
+    {
+     "rank": 197,
+     "name": "RINGUET Noe",
+     "title": "FM",
+     "elo": 2248,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 198,
+     "name": "KAWULOK Marek",
+     "title": "",
+     "elo": 2247,
+     "fed": "CZE",
+     "cat": "SenM"
+    },
+    {
+     "rank": 199,
+     "name": "MUNKHZUL Turmunkh",
+     "title": "WGM",
+     "elo": 2246,
+     "fed": "MGL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 200,
+     "name": "GUT Raphael",
+     "title": "FM",
+     "elo": 2245,
+     "fed": "SUI",
+     "cat": "CadM"
+    },
+    {
+     "rank": 201,
+     "name": "OHLER Julius",
+     "title": "FM",
+     "elo": 2242,
+     "fed": "GER",
+     "cat": "JunM"
+    },
+    {
+     "rank": 202,
+     "name": "PERROUIN Alexian",
+     "title": "",
+     "elo": 2242,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 203,
+     "name": "PHATAK AANJANEYA",
+     "title": "",
+     "elo": 2242,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 204,
+     "name": "ORFILA Kristofer",
+     "title": "",
+     "elo": 2241,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 205,
+     "name": "BELIMAN Alexandro",
+     "title": "FM",
+     "elo": 2240,
+     "fed": "ITA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 206,
+     "name": "OKSENDAL Martin",
+     "title": "FM",
+     "elo": 2240,
+     "fed": "NOR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 207,
+     "name": "MRUDUL DEHANKAR",
+     "title": "WIM",
+     "elo": 2237,
+     "fed": "IND",
+     "cat": "SenF"
+    },
+    {
+     "rank": 208,
+     "name": "SHATIL Or",
+     "title": "FM",
+     "elo": 2237,
+     "fed": "SUI",
+     "cat": "MinF"
+    },
+    {
+     "rank": 209,
+     "name": "IMOMKUZIEVA Nilufarkhon",
+     "title": "WFM",
+     "elo": 2235,
+     "fed": "UZB",
+     "cat": "MinF"
+    },
+    {
+     "rank": 210,
+     "name": "MARTIN Nils",
+     "title": "FM",
+     "elo": 2229,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 211,
+     "name": "KANANA Ziad",
+     "title": "",
+     "elo": 2229,
+     "fed": "SUI",
+     "cat": "MinM"
+    },
+    {
+     "rank": 212,
+     "name": "DELAPLACE Mathias",
+     "title": "",
+     "elo": 2227,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 213,
+     "name": "VILLIERS Thomas",
+     "title": "",
+     "elo": 2227,
+     "fed": "ENG",
+     "cat": "SenM"
+    },
+    {
+     "rank": 214,
+     "name": "BENMESBAH Natacha",
+     "title": "WGM",
+     "elo": 2225,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 215,
+     "name": "VU DINH Adrien",
+     "title": "FM",
+     "elo": 2224,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 216,
+     "name": "BERNARD Ines",
+     "title": "WFM",
+     "elo": 2223,
+     "fed": "FRA",
+     "cat": "MinF"
+    },
+    {
+     "rank": 217,
+     "name": "BURGALAT Eliot",
+     "title": "",
+     "elo": 2219,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 218,
+     "name": "BRZEZINA Pawel",
+     "title": "",
+     "elo": 2218,
+     "fed": "POL",
+     "cat": "BenM"
+    },
+    {
+     "rank": 219,
+     "name": "BOSC Seraphina",
+     "title": "WIM",
+     "elo": 2217,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 220,
+     "name": "SRIANSH DAS",
+     "title": "FM",
+     "elo": 2217,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 221,
+     "name": "HILVERDA Alexander",
+     "title": "",
+     "elo": 2217,
+     "fed": "GER",
+     "cat": "SenM"
+    },
+    {
+     "rank": 222,
+     "name": "SWARA LAKSHMI S NAIR",
+     "title": "WFM",
+     "elo": 2213,
+     "fed": "IND",
+     "cat": "JunF"
+    },
+    {
+     "rank": 223,
+     "name": "KUMAR Prajit Sai",
+     "title": "",
+     "elo": 2211,
+     "fed": "NED",
+     "cat": "CadM"
+    },
+    {
+     "rank": 224,
+     "name": "JANZELJ Lara",
+     "title": "WIM",
+     "elo": 2210,
+     "fed": "SLO",
+     "cat": "SenF"
+    },
+    {
+     "rank": 225,
+     "name": "BOULOS Carlos",
+     "title": "",
+     "elo": 2210,
+     "fed": "LBN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 226,
+     "name": "BASHYLINA Luisa",
+     "title": "WFM",
+     "elo": 2208,
+     "fed": "GER",
+     "cat": "JunF"
+    },
+    {
+     "rank": 227,
+     "name": "FORGUES Fabien",
+     "title": "",
+     "elo": 2207,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 228,
+     "name": "BOUMRAR Ayrad",
+     "title": "FM",
+     "elo": 2206,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 229,
+     "name": "POZZI Gaetan",
+     "title": "",
+     "elo": 2203,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 230,
+     "name": "CORNELISSE Lorelei",
+     "title": "WFM",
+     "elo": 2201,
+     "fed": "NED",
+     "cat": "SenF"
+    },
+    {
+     "rank": 231,
+     "name": "BOULEMNAKHER Karim",
+     "title": "",
+     "elo": 2201,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 232,
+     "name": "SHANGIN Lev",
+     "title": "",
+     "elo": 2201,
+     "fed": "USA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 233,
+     "name": "LILLIEHOOK Victor",
+     "title": "",
+     "elo": 2200,
+     "fed": "SWE",
+     "cat": "BenM"
+    },
+    {
+     "rank": 234,
+     "name": "SMIETANSKA Wiktoria",
+     "title": "",
+     "elo": 2200,
+     "fed": "POL",
+     "cat": "MinF"
+    },
+    {
+     "rank": 235,
+     "name": "WANG Aaron",
+     "title": "",
+     "elo": 2199,
+     "fed": "USA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 236,
+     "name": "WARNIER Yanis",
+     "title": "",
+     "elo": 2199,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 237,
+     "name": "BALTZER Yoan",
+     "title": "",
+     "elo": 2197,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 238,
+     "name": "ROGANOVA Maxime",
+     "title": "",
+     "elo": 2195,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 239,
+     "name": "SABATIER Mathis",
+     "title": "",
+     "elo": 2195,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 240,
+     "name": "KHALILOVA Madinabonu",
+     "title": "",
+     "elo": 2194,
+     "fed": "UZB",
+     "cat": "CadF"
+    },
+    {
+     "rank": 241,
+     "name": "MORAIS Thomas",
+     "title": "FM",
+     "elo": 2192,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 242,
+     "name": "OZDEMIR Serhan Berat",
+     "title": "FM",
+     "elo": 2192,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 243,
+     "name": "ZHANG Junyi",
+     "title": "",
+     "elo": 2192,
+     "fed": "ENG",
+     "cat": "PupM"
+    },
+    {
+     "rank": 244,
+     "name": "KANTANE Anna",
+     "title": "WIM",
+     "elo": 2190,
+     "fed": "POL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 245,
+     "name": "ARZUR Maia",
+     "title": "WFM",
+     "elo": 2189,
+     "fed": "FRA",
+     "cat": "CadF"
+    },
+    {
+     "rank": 246,
+     "name": "KARACSONYI Kata",
+     "title": "WIM",
+     "elo": 2187,
+     "fed": "HUN",
+     "cat": "JunF"
+    },
+    {
+     "rank": 247,
+     "name": "TOURE Ananth",
+     "title": "",
+     "elo": 2187,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 248,
+     "name": "NIMAY AGRAWAL",
+     "title": "",
+     "elo": 2182,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 249,
+     "name": "REYAN MD.",
+     "title": "FM",
+     "elo": 2180,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 250,
+     "name": "PON LE BRUN Gregoire",
+     "title": "",
+     "elo": 2180,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 251,
+     "name": "FILINDASH Nikita",
+     "title": "",
+     "elo": 2177,
+     "fed": "CZE",
+     "cat": "BenM"
+    },
+    {
+     "rank": 252,
+     "name": "STAROSTA Martyna",
+     "title": "WIM",
+     "elo": 2175,
+     "fed": "POL",
+     "cat": "JunF"
+    },
+    {
+     "rank": 253,
+     "name": "COSTANTINO Claudio Emanuele",
+     "title": "",
+     "elo": 2175,
+     "fed": "ITA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 254,
+     "name": "DUBUISSON Samuel",
+     "title": "",
+     "elo": 2173,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 255,
+     "name": "BEDHOUCHE Rayan",
+     "title": "",
+     "elo": 2172,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 256,
+     "name": "MORELL Oscar",
+     "title": "",
+     "elo": 2171,
+     "fed": "SWE",
+     "cat": "MinM"
+    },
+    {
+     "rank": 257,
+     "name": "THILL-SOLENTE Gabriel",
+     "title": "",
+     "elo": 2169,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 258,
+     "name": "SAAD Gabriel",
+     "title": "",
+     "elo": 2168,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 259,
+     "name": "LHOTSKA Anna",
+     "title": "WFM",
+     "elo": 2166,
+     "fed": "CZE",
+     "cat": "SenF"
+    },
+    {
+     "rank": 260,
+     "name": "CHARVI A",
+     "title": "FM",
+     "elo": 2165,
+     "fed": "IND",
+     "cat": "PupF"
+    },
+    {
+     "rank": 261,
+     "name": "BLANQUET Camille",
+     "title": "WFM",
+     "elo": 2159,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 262,
+     "name": "SACHI JAIN",
+     "title": "WFM",
+     "elo": 2157,
+     "fed": "IND",
+     "cat": "CadF"
+    },
+    {
+     "rank": 263,
+     "name": "JANI KUSHAL R",
+     "title": "FM",
+     "elo": 2155,
+     "fed": "IND",
+     "cat": "JunM"
+    },
+    {
+     "rank": 264,
+     "name": "BAROYAN Davit",
+     "title": "",
+     "elo": 2154,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 265,
+     "name": "VAN DER WERF Joel",
+     "title": "",
+     "elo": 2154,
+     "fed": "NED",
+     "cat": "SenM"
+    },
+    {
+     "rank": 266,
+     "name": "EL KAROUI Adam",
+     "title": "",
+     "elo": 2151,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 267,
+     "name": "EL MCHAOURI MAS Younes",
+     "title": "",
+     "elo": 2147,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 268,
+     "name": "SAINE Zachary",
+     "title": "",
+     "elo": 2147,
+     "fed": "CAN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 269,
+     "name": "SOGHOMONYAN Tigran",
+     "title": "",
+     "elo": 2147,
+     "fed": "ARM",
+     "cat": "MinM"
+    },
+    {
+     "rank": 270,
+     "name": "GAIKWAD Siddhant",
+     "title": "FM",
+     "elo": 2146,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 271,
+     "name": "FERREIRA Vasco Capitao Mendes",
+     "title": "",
+     "elo": 2144,
+     "fed": "POR",
+     "cat": "BenM"
+    },
+    {
+     "rank": 272,
+     "name": "MAZZINI Mauro",
+     "title": "",
+     "elo": 2144,
+     "fed": "ITA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 273,
+     "name": "ACHOUR Mohamed Anis",
+     "title": "",
+     "elo": 2143,
+     "fed": "ALG",
+     "cat": "SenM"
+    },
+    {
+     "rank": 274,
+     "name": "MESTRALLET Ivan",
+     "title": "",
+     "elo": 2142,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 275,
+     "name": "EUSTACHE Boris",
+     "title": "",
+     "elo": 2135,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 276,
+     "name": "LAZO Andrei",
+     "title": "FM",
+     "elo": 2134,
+     "fed": "MDA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 277,
+     "name": "SALIMOVA Asal",
+     "title": "WFM",
+     "elo": 2134,
+     "fed": "UZB",
+     "cat": "SenF"
+    },
+    {
+     "rank": 278,
+     "name": "DEMIRBAS Emre",
+     "title": "",
+     "elo": 2131,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 279,
+     "name": "TANG Terrence",
+     "title": "",
+     "elo": 2130,
+     "fed": "AUS",
+     "cat": "SenM"
+    },
+    {
+     "rank": 280,
+     "name": "PRATITEE BORDOLOI",
+     "title": "WFM",
+     "elo": 2129,
+     "fed": "IND",
+     "cat": "BenF"
+    },
+    {
+     "rank": 281,
+     "name": "PATTNAYAK NILSU",
+     "title": "",
+     "elo": 2128,
+     "fed": "IND",
+     "cat": "SenM"
+    },
+    {
+     "rank": 282,
+     "name": "MIKALAJUNAS Kajus",
+     "title": "",
+     "elo": 2127,
+     "fed": "ENG",
+     "cat": "MinM"
+    },
+    {
+     "rank": 283,
+     "name": "BUZZONI Eugenio",
+     "title": "",
+     "elo": 2126,
+     "fed": "GER",
+     "cat": "SenM"
+    },
+    {
+     "rank": 284,
+     "name": "AKSHAT SUREKA",
+     "title": "FM",
+     "elo": 2122,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 285,
+     "name": "DE MARTINO Daniele",
+     "title": "",
+     "elo": 2122,
+     "fed": "ITA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 286,
+     "name": "VILLENEUVE Robin",
+     "title": "",
+     "elo": 2118,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 287,
+     "name": "OUARDI Imad",
+     "title": "",
+     "elo": 2115,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 288,
+     "name": "HNG Mei-En Emmanuelle",
+     "title": "WFM",
+     "elo": 2111,
+     "fed": "SGP",
+     "cat": "SenF"
+    },
+    {
+     "rank": 289,
+     "name": "MALIKOVA Marjona",
+     "title": "WIM",
+     "elo": 2108,
+     "fed": "UZB",
+     "cat": "SenF"
+    },
+    {
+     "rank": 290,
+     "name": "STOLL Lucia",
+     "title": "",
+     "elo": 2107,
+     "fed": "FRA",
+     "cat": "CadF"
+    },
+    {
+     "rank": 291,
+     "name": "DUQUESNOY Jean-Philippe",
+     "title": "",
+     "elo": 2105,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 292,
+     "name": "HATZL Johannes",
+     "title": "",
+     "elo": 2105,
+     "fed": "AUT",
+     "cat": "SenM"
+    },
+    {
+     "rank": 293,
+     "name": "FAVAREL Camille",
+     "title": "",
+     "elo": 2104,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 294,
+     "name": "TOURE Vasanth",
+     "title": "",
+     "elo": 2103,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 295,
+     "name": "GENAND Theo",
+     "title": "",
+     "elo": 2101,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 296,
+     "name": "DENIZET Briac",
+     "title": "",
+     "elo": 2100,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 297,
+     "name": "DURAND-BENMOUSSA Roman",
+     "title": "",
+     "elo": 2100,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 298,
+     "name": "NEGRE Emilie",
+     "title": "WFM",
+     "elo": 2075,
+     "fed": "FRA",
+     "cat": "MinF"
+    },
+    {
+     "rank": 299,
+     "name": "PERRET Timothe",
+     "title": "",
+     "elo": 2032,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 300,
+     "name": "PROTOPOPESCU Luca",
+     "title": "",
+     "elo": 2029,
+     "fed": "FRA",
+     "cat": "PouM"
+    }
+   ]
+  },
+  {
+   "id": "accession",
+   "name": "Accession −2200",
+   "players": [
+    {
+     "rank": 1,
+     "name": "MEFTAHI Houssem Eddine",
+     "title": "IM",
+     "elo": 2107,
+     "fed": "TUN",
+     "cat": "SenM"
+    },
+    {
+     "rank": 2,
+     "name": "SWARA LAKSHMI S NAIR",
+     "title": "WFM",
+     "elo": 2098,
+     "fed": "IND",
+     "cat": "JunF"
+    },
+    {
+     "rank": 3,
+     "name": "GRANDY Aurelien",
+     "title": "",
+     "elo": 2094,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 4,
+     "name": "GUILLAUMOND Matthieu",
+     "title": "",
+     "elo": 2094,
+     "fed": "NED",
+     "cat": "BenM"
+    },
+    {
+     "rank": 5,
+     "name": "AKSHAT SUREKA",
+     "title": "FM",
+     "elo": 2093,
+     "fed": "IND",
+     "cat": "CadM"
+    },
+    {
+     "rank": 6,
+     "name": "GARAY Enzo",
+     "title": "",
+     "elo": 2089,
+     "fed": "NED",
+     "cat": "CadM"
+    },
+    {
+     "rank": 7,
+     "name": "RAYNE Remy",
+     "title": "",
+     "elo": 2086,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 8,
+     "name": "YASASWI KRISHNA BOMM",
+     "title": "WFM",
+     "elo": 2085,
+     "fed": "IND",
+     "cat": "MinF"
+    },
+    {
+     "rank": 9,
+     "name": "EL KAROUI Noe",
+     "title": "",
+     "elo": 2083,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 10,
+     "name": "DELADERRIERE Apollo",
+     "title": "",
+     "elo": 2081,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 11,
+     "name": "GUILLEMART Serge",
+     "title": "",
+     "elo": 2080,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 12,
+     "name": "TELLARINI Lorenzo",
+     "title": "",
+     "elo": 2078,
+     "fed": "ITA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 13,
+     "name": "DARVEKAR Yash",
+     "title": "",
+     "elo": 2075,
+     "fed": "CAN",
+     "cat": "CadM"
+    },
+    {
+     "rank": 14,
+     "name": "BAYARMAA Bayarjargal",
+     "title": "WIM",
+     "elo": 2070,
+     "fed": "MGL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 15,
+     "name": "ASATRYAN Sona",
+     "title": "WIM",
+     "elo": 2069,
+     "fed": "ARM",
+     "cat": "SenF"
+    },
+    {
+     "rank": 16,
+     "name": "VEDANT YOGESH KALE",
+     "title": "",
+     "elo": 2065,
+     "fed": "IND",
+     "cat": "BenM"
+    },
+    {
+     "rank": 17,
+     "name": "BIBAH Wassil",
+     "title": "",
+     "elo": 2063,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 18,
+     "name": "POON Pak Yu",
+     "title": "",
+     "elo": 2063,
+     "fed": "HKG",
+     "cat": "BenM"
+    },
+    {
+     "rank": 19,
+     "name": "MANSUROVA Mumtozbegim",
+     "title": "",
+     "elo": 2061,
+     "fed": "UZB",
+     "cat": "CadF"
+    },
+    {
+     "rank": 20,
+     "name": "MASSARDO Quentin",
+     "title": "",
+     "elo": 2060,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 21,
+     "name": "MORELL Ludvig",
+     "title": "",
+     "elo": 2057,
+     "fed": "SWE",
+     "cat": "JunM"
+    },
+    {
+     "rank": 22,
+     "name": "ZIEGLER Nate",
+     "title": "",
+     "elo": 2056,
+     "fed": "USA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 23,
+     "name": "HNG Mei-Xian Eunice",
+     "title": "WFM",
+     "elo": 2050,
+     "fed": "SGP",
+     "cat": "SenF"
+    },
+    {
+     "rank": 24,
+     "name": "ARYAN MEHTA",
+     "title": "",
+     "elo": 2050,
+     "fed": "IND",
+     "cat": "PupM"
+    },
+    {
+     "rank": 25,
+     "name": "WAUTERS Alain",
+     "title": "",
+     "elo": 2045,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 26,
+     "name": "CHENNOUFI Amine",
+     "title": "",
+     "elo": 2042,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 27,
+     "name": "DELADERRIERE Calypso",
+     "title": "",
+     "elo": 2042,
+     "fed": "FRA",
+     "cat": "JunF"
+    },
+    {
+     "rank": 28,
+     "name": "HU Junyan",
+     "title": "",
+     "elo": 2042,
+     "fed": "ENG",
+     "cat": "PouM"
+    },
+    {
+     "rank": 29,
+     "name": "STOLL Thomas",
+     "title": "",
+     "elo": 2033,
+     "fed": "ITA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 30,
+     "name": "KARACSONYI Bank",
+     "title": "",
+     "elo": 2028,
+     "fed": "HUN",
+     "cat": "MinM"
+    },
+    {
+     "rank": 31,
+     "name": "CARISSAN Matteo",
+     "title": "",
+     "elo": 2022,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 32,
+     "name": "AYDOGDU Cagatay",
+     "title": "",
+     "elo": 2013,
+     "fed": "TUR",
+     "cat": "SenM"
+    },
+    {
+     "rank": 33,
+     "name": "KARACSONYI Luca",
+     "title": "",
+     "elo": 2008,
+     "fed": "HUN",
+     "cat": "CadF"
+    },
+    {
+     "rank": 34,
+     "name": "ALFANO Emilie",
+     "title": "WFM",
+     "elo": 1999,
+     "fed": "FRA",
+     "cat": "MinF"
+    },
+    {
+     "rank": 35,
+     "name": "REINERTSEN Edvard",
+     "title": "",
+     "elo": 1989,
+     "fed": "NOR",
+     "cat": "CadM"
+    },
+    {
+     "rank": 36,
+     "name": "ABITBOL Ethan",
+     "title": "",
+     "elo": 1971,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 37,
+     "name": "CAPUTO Rossano",
+     "title": "",
+     "elo": 1969,
+     "fed": "ITA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 38,
+     "name": "GARRIGUE Mahel",
+     "title": "",
+     "elo": 1964,
+     "fed": "FRA",
+     "cat": "CadM"
+    },
+    {
+     "rank": 39,
+     "name": "GACHBAR Imrane",
+     "title": "",
+     "elo": 1962,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 40,
+     "name": "BUSSON Benoit",
+     "title": "",
+     "elo": 1958,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 41,
+     "name": "DELADERRIERE Helio",
+     "title": "",
+     "elo": 1955,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 42,
+     "name": "DESTIC Elena",
+     "title": "",
+     "elo": 1954,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 43,
+     "name": "PEAN Leonard",
+     "title": "",
+     "elo": 1944,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 44,
+     "name": "JEANBART Pierre",
+     "title": "",
+     "elo": 1942,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 45,
+     "name": "LEMIERE Frederic",
+     "title": "",
+     "elo": 1942,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 46,
+     "name": "SUEZ-PANAMA Gilles",
+     "title": "",
+     "elo": 1937,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 47,
+     "name": "BOUDJELLAL Yaqin",
+     "title": "",
+     "elo": 1926,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 48,
+     "name": "SIVASHANKAR Samyukta",
+     "title": "",
+     "elo": 1922,
+     "fed": "LUX",
+     "cat": "MinF"
+    },
+    {
+     "rank": 49,
+     "name": "MOUGENOT Sacha",
+     "title": "",
+     "elo": 1918,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 50,
+     "name": "VALYAEV Paul",
+     "title": "",
+     "elo": 1917,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 51,
+     "name": "BENYAHIA Ali",
+     "title": "",
+     "elo": 1905,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 52,
+     "name": "BONNAFOUS Michel",
+     "title": "",
+     "elo": 1905,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 53,
+     "name": "BARBAGGI Sasha",
+     "title": "",
+     "elo": 1898,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 54,
+     "name": "HERNANDEZ BERMUDEZ Manuela",
+     "title": "WFM",
+     "elo": 1894,
+     "fed": "COL",
+     "cat": "SenF"
+    },
+    {
+     "rank": 55,
+     "name": "RIVEAUX Bertrand",
+     "title": "",
+     "elo": 1890,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 56,
+     "name": "DUCHATEL Cyrielle",
+     "title": "",
+     "elo": 1889,
+     "fed": "FRA",
+     "cat": "BenF"
+    },
+    {
+     "rank": 57,
+     "name": "MARCELLIER Lucie",
+     "title": "",
+     "elo": 1885,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 58,
+     "name": "TOJOMALALA Aiko",
+     "title": "",
+     "elo": 1884,
+     "fed": "MAD",
+     "cat": "MinM"
+    },
+    {
+     "rank": 59,
+     "name": "AUZANNE Remi",
+     "title": "",
+     "elo": 1879,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 60,
+     "name": "COSTANTINO Gaia",
+     "title": "",
+     "elo": 1871,
+     "fed": "ITA",
+     "cat": "CadF"
+    },
+    {
+     "rank": 61,
+     "name": "WAUTERS Laurent",
+     "title": "",
+     "elo": 1871,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 62,
+     "name": "MAIFFRET Patrick",
+     "title": "",
+     "elo": 1866,
+     "fed": "MNC",
+     "cat": "VetM"
+    },
+    {
+     "rank": 63,
+     "name": "DOS SANTOS Mickael",
+     "title": "",
+     "elo": 1862,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 64,
+     "name": "WANG Yushin Andrea",
+     "title": "",
+     "elo": 1860,
+     "fed": "TPE",
+     "cat": "CadF"
+    },
+    {
+     "rank": 65,
+     "name": "MARTONE Gennaro",
+     "title": "",
+     "elo": 1852,
+     "fed": "ITA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 66,
+     "name": "SYLVESTRE-BARON Laurent",
+     "title": "",
+     "elo": 1852,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 67,
+     "name": "MINELLI Mattia",
+     "title": "",
+     "elo": 1848,
+     "fed": "ITA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 68,
+     "name": "HARTMANN Dominique",
+     "title": "",
+     "elo": 1847,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 69,
+     "name": "BORNE Milan",
+     "title": "",
+     "elo": 1842,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 70,
+     "name": "BARBARESCO Achille",
+     "title": "",
+     "elo": 1841,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 71,
+     "name": "DAVID Guillaume",
+     "title": "",
+     "elo": 1840,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 72,
+     "name": "KADOUR Tristan",
+     "title": "",
+     "elo": 1833,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 73,
+     "name": "HILEYAN Michel",
+     "title": "",
+     "elo": 1830,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 74,
+     "name": "KINOSHITA Kanako",
+     "title": "",
+     "elo": 1824,
+     "fed": "JPN",
+     "cat": "SenF"
+    },
+    {
+     "rank": 75,
+     "name": "HY Robin",
+     "title": "",
+     "elo": 1822,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 76,
+     "name": "IGHILAHRIZ Said",
+     "title": "",
+     "elo": null,
+     "fed": "FRA",
+     "cat": ""
+    },
+    {
+     "rank": 77,
+     "name": "BEIL Romane",
+     "title": "",
+     "elo": 1818,
+     "fed": "FRA",
+     "cat": "JunF"
+    },
+    {
+     "rank": 78,
+     "name": "ANICETTE Hugues",
+     "title": "",
+     "elo": 1816,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 79,
+     "name": "NEY-ALEXANDRE Ylan",
+     "title": "",
+     "elo": 1815,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 80,
+     "name": "BORNE Maxim",
+     "title": "",
+     "elo": 1810,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 81,
+     "name": "DILLENSCHNEIDER Antoine",
+     "title": "",
+     "elo": 1807,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 82,
+     "name": "SEMPE Pierre",
+     "title": "",
+     "elo": 1799,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 83,
+     "name": "MICHID JARGALSAIKHAN",
+     "title": "",
+     "elo": 1798,
+     "fed": "KOR",
+     "cat": "JunF"
+    },
+    {
+     "rank": 84,
+     "name": "CYPRIENNE FONSAT Ethan",
+     "title": "",
+     "elo": 1791,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 85,
+     "name": "AADHYA JAIN",
+     "title": "",
+     "elo": 1777,
+     "fed": "IND",
+     "cat": "MinF"
+    },
+    {
+     "rank": 86,
+     "name": "YU Etan",
+     "title": "",
+     "elo": 1769,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 87,
+     "name": "LASSERRE Marc",
+     "title": "",
+     "elo": 1759,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 88,
+     "name": "HAMMERLE Jose",
+     "title": "",
+     "elo": 1758,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 89,
+     "name": "PLAS BIEJ Fabian",
+     "title": "",
+     "elo": 1756,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 90,
+     "name": "ABITBOL Elie",
+     "title": "",
+     "elo": 1755,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 91,
+     "name": "FANGET Sullys",
+     "title": "",
+     "elo": 1749,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 92,
+     "name": "LEMAIRE Augustin",
+     "title": "",
+     "elo": 1742,
+     "fed": "FRA",
+     "cat": "PouM"
+    },
+    {
+     "rank": 93,
+     "name": "MORELL Adam",
+     "title": "",
+     "elo": 1740,
+     "fed": "SWE",
+     "cat": "SenM"
+    },
+    {
+     "rank": 94,
+     "name": "RAFFIN-SUMYK Piermael",
+     "title": "",
+     "elo": 1740,
+     "fed": "FRA",
+     "cat": "JunM"
+    },
+    {
+     "rank": 95,
+     "name": "ROLAND Gautier",
+     "title": "",
+     "elo": 1740,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 96,
+     "name": "OLIVEIRA Martin",
+     "title": "",
+     "elo": 1737,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 97,
+     "name": "ROGER Patrick",
+     "title": "",
+     "elo": 1731,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 98,
+     "name": "PIERRE-MAUZOLE Jonathan",
+     "title": "",
+     "elo": 1729,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 99,
+     "name": "COLANDREA Sauveur",
+     "title": "",
+     "elo": 1726,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 100,
+     "name": "MADRANGES Jean",
+     "title": "",
+     "elo": 1720,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 101,
+     "name": "WEIL Francois",
+     "title": "",
+     "elo": 1717,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 102,
+     "name": "MANSARD Gregoire",
+     "title": "",
+     "elo": 1715,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 103,
+     "name": "GRANDSIRE Vincent",
+     "title": "",
+     "elo": 1713,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 104,
+     "name": "RIMBERT Bradley",
+     "title": "",
+     "elo": 1708,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 105,
+     "name": "BAFFIER Jean-Louis",
+     "title": "",
+     "elo": 1705,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 106,
+     "name": "BRISSONNEAU Laurent",
+     "title": "",
+     "elo": 1705,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 107,
+     "name": "BOUMRAR Emma",
+     "title": "",
+     "elo": 1682,
+     "fed": "FRA",
+     "cat": "MinF"
+    },
+    {
+     "rank": 108,
+     "name": "ROONEY Caelan",
+     "title": "",
+     "elo": 1669,
+     "fed": "ENG",
+     "cat": "SenM"
+    },
+    {
+     "rank": 109,
+     "name": "NIHAL PARVATHANENI",
+     "title": "",
+     "elo": 1664,
+     "fed": "IND",
+     "cat": "MinM"
+    },
+    {
+     "rank": 110,
+     "name": "NICAUD Corentin",
+     "title": "",
+     "elo": 1649,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 111,
+     "name": "LE ROUX Nathanael",
+     "title": "",
+     "elo": 1623,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 112,
+     "name": "DERIEN Robert",
+     "title": "",
+     "elo": 1614,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 113,
+     "name": "HOLMGREN Emilian",
+     "title": "",
+     "elo": 1601,
+     "fed": "CAN",
+     "cat": "CadM"
+    },
+    {
+     "rank": 114,
+     "name": "SEMPE Timeo",
+     "title": "",
+     "elo": 1597,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 115,
+     "name": "PARANQUE Louis",
+     "title": "",
+     "elo": 1592,
+     "fed": "FRA",
+     "cat": "PouM"
+    },
+    {
+     "rank": 116,
+     "name": "TAYLOR Lisa",
+     "title": "",
+     "elo": 1589,
+     "fed": "FRA",
+     "cat": "MinF"
+    }
+   ]
+  },
+  {
+   "id": "zelos",
+   "name": "Petits Zélos −1700",
+   "players": [
+    {
+     "rank": 1,
+     "name": "HAMON Alexandre",
+     "title": "",
+     "elo": 1659,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 2,
+     "name": "STOLL Elias",
+     "title": "",
+     "elo": 1652,
+     "fed": "FRA",
+     "cat": "MinM"
+    },
+    {
+     "rank": 3,
+     "name": "DUCHATEL Maxime",
+     "title": "",
+     "elo": 1651,
+     "fed": "FRA",
+     "cat": "BenM"
+    },
+    {
+     "rank": 4,
+     "name": "ZHIVOTOV Igor",
+     "title": "",
+     "elo": 1642,
+     "fed": "SRB",
+     "cat": "SenM"
+    },
+    {
+     "rank": 5,
+     "name": "GRAILLON Baptiste",
+     "title": "",
+     "elo": 1629,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 6,
+     "name": "MAGGIO Stephane",
+     "title": "",
+     "elo": 1586,
+     "fed": "FRA",
+     "cat": "SepM"
+    },
+    {
+     "rank": 7,
+     "name": "MALARET Antonin",
+     "title": "",
+     "elo": 1579,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 8,
+     "name": "HOVAGUIMIAN Gerard",
+     "title": "",
+     "elo": 1570,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 9,
+     "name": "BOUDET Nicole",
+     "title": "",
+     "elo": 1568,
+     "fed": "FRA",
+     "cat": "VetF"
+    },
+    {
+     "rank": 10,
+     "name": "LIBRECHT Yann",
+     "title": "",
+     "elo": 1567,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 11,
+     "name": "TABARY Charlene",
+     "title": "",
+     "elo": 1565,
+     "fed": "FRA",
+     "cat": "SenF"
+    },
+    {
+     "rank": 12,
+     "name": "TAKADA Soshiro",
+     "title": "",
+     "elo": 1553,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 13,
+     "name": "DUTTI Guillaume",
+     "title": "",
+     "elo": 1544,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 14,
+     "name": "LASSALLE Marc",
+     "title": "",
+     "elo": 1540,
+     "fed": "FRA",
+     "cat": "VetM"
+    },
+    {
+     "rank": 15,
+     "name": "CARISSAN Alice",
+     "title": "",
+     "elo": 1533,
+     "fed": "FRA",
+     "cat": "BenF"
+    },
+    {
+     "rank": 16,
+     "name": "BOUCEKINE Mekine",
+     "title": "",
+     "elo": null,
+     "fed": "FRA",
+     "cat": ""
+    },
+    {
+     "rank": 17,
+     "name": "MARION Aymeric",
+     "title": "",
+     "elo": 1520,
+     "fed": "FRA",
+     "cat": "PouM"
+    },
+    {
+     "rank": 18,
+     "name": "GOURDEAU Marie-Christine",
+     "title": "",
+     "elo": 1501,
+     "fed": "FRA",
+     "cat": "VetF"
+    },
+    {
+     "rank": 19,
+     "name": "SIVASHANKAR Shrishti",
+     "title": "",
+     "elo": 1498,
+     "fed": "LUX",
+     "cat": "PouF"
+    },
+    {
+     "rank": 20,
+     "name": "CASSAM-CHENAI Lea",
+     "title": "",
+     "elo": 1481,
+     "fed": "FRA",
+     "cat": "BenF"
+    },
+    {
+     "rank": 21,
+     "name": "DUCHATEL Sebastien",
+     "title": "",
+     "elo": 1473,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 22,
+     "name": "MATTEODA Valentin",
+     "title": "",
+     "elo": 1451,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 23,
+     "name": "CARISSAN Yannick",
+     "title": "",
+     "elo": 1435,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 24,
+     "name": "LUTEYN Raphaelle",
+     "title": "",
+     "elo": 1435,
+     "fed": "FRA",
+     "cat": "SepF"
+    },
+    {
+     "rank": 25,
+     "name": "BELLINI Alexandre",
+     "title": "",
+     "elo": 1419,
+     "fed": "FRA",
+     "cat": "PupM"
+    },
+    {
+     "rank": 26,
+     "name": "OLIVEIRA David",
+     "title": "",
+     "elo": 1418,
+     "fed": "FRA",
+     "cat": "SenM"
+    },
+    {
+     "rank": 27,
+     "name": "GERMAIN Alexandre",
+     "title": "",
+     "elo": 1410,
+     "fed": "FRA",
+     "cat": "PouM"
+    },
+    {
+     "rank": 28,
+     "name": "VALYAEV Philippe",
+     "title": "",
+     "elo": null,
+     "fed": "FRA",
+     "cat": ""
+    },
+    {
+     "rank": 29,
+     "name": "SWAMINATHAN Castouribaye",
+     "title": "",
+     "elo": 1399,
+     "fed": "FRA",
+     "cat": "VetF"
+    },
+    {
+     "rank": 30,
+     "name": "ZHIVOTOVA Maiia",
+     "title": "",
+     "elo": 1399,
+     "fed": "SRB",
+     "cat": "PouF"
+    },
+    {
+     "rank": 31,
+     "name": "MOUGENOT Charlie",
+     "title": "",
+     "elo": 1299,
+     "fed": "FRA",
+     "cat": "PupF"
+    }
+   ]
+  }
+ ]
+}

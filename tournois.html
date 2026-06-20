@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tournois &amp; règlement — Dole Open International 2026</title>
+  <meta name="description" content="Les trois tournois du Dole Open 2026 : Masters +2100, Accession −2200, Petits Zélos −1700. Règlement, cadence, byes et conditions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/i18n.js"></script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+      <nav class="links" id="nav">
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="tournois.html" aria-current="page" data-i18n="nav.tournois">Tournois</a>
+        <a href="programme.html" data-i18n="nav.programme">Programme</a>
+        <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+        <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+        <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="toggleLang()">EN</button>
+        <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section style="padding-bottom:24px">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="tn.eyebrow">Les compétitions</p>
+      <h2 data-i18n="tn.title">Trois tournois homologués FIDE</h2>
+      <p class="lead" data-i18n="tn.lead">Choisissez la compétition adaptée à votre niveau. Tous les tournois se jouent en 9 rondes, à la cadence longue, une ronde par jour à 14h30.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid cols-3">
+        <div class="card">
+          <span class="tag" data-i18n="tn.t1.tag">Tournoi mixte · phare</span>
+          <h3>Masters +2100</h3>
+          <p class="muted mt-0" data-i18n-html="tn.t1.lvl">Joueurs classés <b style="color:var(--ink)">au-dessus de 2100 Elo</b></p>
+          <p data-i18n="tn.t1.p">Open international homologué FIDE, dans le cadre du championnat du monde. Le tournoi de référence du Dole Open.</p>
+          <hr class="rule" style="margin:16px 0">
+          <p class="price">8 000 €</p>
+          <p class="muted" data-i18n="tn.1st">1ᵉʳ prix · classement général</p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="tn.t2.tag">Accession</span>
+          <h3>Tournoi −2200</h3>
+          <p class="muted mt-0" data-i18n-html="tn.t2.lvl">Joueurs classés <b style="color:var(--ink)">en dessous de 2200 Elo</b></p>
+          <p data-i18n="tn.t2.p">Le tournoi de la progression, pour confirmer et viser le palier supérieur. Homologué FIDE.</p>
+          <hr class="rule" style="margin:16px 0">
+          <p class="price">800 €</p>
+          <p class="muted" data-i18n="tn.1st">1ᵉʳ prix · classement général</p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="tn.t3.tag">Jeunes &amp; espoirs</span>
+          <h3>Petits Zélos −1700</h3>
+          <p class="muted mt-0" data-i18n-html="tn.t3.lvl">Joueurs classés <b style="color:var(--ink)">en dessous de 1700 Elo</b></p>
+          <p data-i18n="tn.t3.p">Une première grande compétition pour les talents en devenir, dans les meilleures conditions.</p>
+          <hr class="rule" style="margin:16px 0">
+          <p class="price">250 €</p>
+          <p class="muted" data-i18n="tn.1st">1ᵉʳ prix · classement général</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="tn.rules.eyebrow">Le règlement</p>
+        <h2 data-i18n="tn.rules.title">Format &amp; conditions de jeu</h2>
+      </div>
+      <dl class="dl">
+        <dt data-i18n="tn.r.system.t">Système</dt><dd data-i18n="tn.r.system.d">Système suisse, 9 rondes, appariement FIDE.</dd>
+        <dt data-i18n="tn.r.cad.t">Cadence</dt><dd data-i18n="tn.r.cad.d">1h40 pour 40 coups, suivi d'un ajout de 30 min, avec un incrément de 30 s par coup depuis le début de la partie.</dd>
+        <dt data-i18n="tn.r.rhythm.t">Rythme</dt><dd data-i18n-html="tn.r.rhythm.d">Une ronde par jour, pas de double ronde. Début des rondes tous les jours à <b>14h30</b>.</dd>
+        <dt data-i18n="tn.r.fide.t">Homologation</dt><dd data-i18n="tn.r.fide.d">Tournois homologués FIDE. Open homologué dans le cadre du championnat du monde.</dd>
+        <dt data-i18n="tn.r.elo.t">Elo de référence</dt><dd data-i18n-html="tn.r.elo.d">Elo pris en compte au <b>01/07/2026</b>.</dd>
+        <dt data-i18n="tn.r.check.t">Pointage</dt><dd data-i18n="tn.r.check.d">Pointage des joueurs via l'application officielle du tournoi.</dd>
+        <dt data-i18n="tn.r.bye1.t">Byes — Masters</dt><dd data-i18n="tn.r.bye1.d">1 bye possible avant la 5ᵉ ronde.</dd>
+        <dt data-i18n="tn.r.bye2.t">Byes — autres</dt><dd data-i18n="tn.r.bye2.d">2 byes possibles avant la 6ᵉ ronde.</dd>
+        <dt data-i18n="tn.r.inv.t">Conditions &amp; invitations</dt><dd>→ <a href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a></dd>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap center">
+      <p class="eyebrow" data-i18n="cta.limited">Places limitées</p>
+      <h2 data-i18n="tn.cta.title">Inscrivez-vous dès maintenant</h2>
+      <p class="lead" style="margin:0 auto 28px" data-i18n="tn.cta.lead">Tarif réduit jusqu'au 1ᵉʳ juillet 2026.</p>
+      <a class="btn btn-gold" href="infos.html#inscription" data-i18n="tn.cta.btn">Voir les tarifs &amp; s'inscrire</a>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+          <p class="muted" style="margin-top:14px; max-width:36ch" data-i18n="foot.tagline">Tournoi international d'échecs homologué FIDE, organisé par L'Échiquier du Roy René.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.nav">Navigation</h4>
+          <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+          <a href="programme.html" data-i18n="nav.programme">Programme</a>
+          <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+          <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+          <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+        </div>
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <a href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a>
+          <span class="muted" style="font-size:.9rem">Pasino Grand Aix<br>21 av. de l'Europe<br>13090 Aix-en-Provence</span>
+        </div>
+      </div>
+      <p class="fine" data-i18n="foot.fine">© 2026 Dole Open International · L'Échiquier du Roy René. Tournois homologués FIDE. Elo au 01/07/2026.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

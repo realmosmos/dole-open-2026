@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dole Open International 2026 — Tournoi d'échecs FIDE · Aix-en-Provence</title>
+  <meta name="description" content="Dole Open International 2026 — du 18 au 26 juillet au Pasino Grand Aix, Aix-en-Provence. Tournoi d'échecs homologué FIDE, 9 rondes, plus de 30 000 € de prix. Inscriptions ouvertes." />
+  <meta property="og:title" content="Dole Open International 2026" />
+  <meta property="og:description" content="18–26 juillet 2026 · Pasino Grand Aix · Plus de 30 000 € de prix · Homologué FIDE" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/i18n.js"></script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+      <nav class="links" id="nav">
+        <a href="index.html" aria-current="page" data-i18n="nav.home">Accueil</a>
+        <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+        <a href="programme.html" data-i18n="nav.programme">Programme</a>
+        <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+        <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+        <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="toggleLang()">EN</button>
+        <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="piece">♞</div>
+    <div class="wrap">
+      <p class="present" data-i18n="home.present">L'Échiquier du Roy René présente</p>
+      <h1>Dole Open<br>International<span data-i18n="home.edition">Édition 2026</span></h1>
+      <div class="meta">
+        <span data-i18n-html="home.dates"><b>18 → 26 juillet 2026</b></span>
+        <span class="dot">◆</span>
+        <span data-i18n-html="home.venueline">Pasino Grand Aix · <b>Aix-en-Provence</b></span>
+        <span class="dot">◆</span>
+        <span class="tag-fide" data-i18n="home.fide">Homologué FIDE</span>
+      </div>
+      <p class="lead" data-i18n="home.lead">Neuf rondes, trois tournois et plus de 30 000 € de prix dans l'un des plus beaux cadres de Provence. Places limitées — réservez la vôtre.</p>
+      <div class="btn-row" style="margin-top:28px">
+        <a class="btn btn-gold" href="infos.html#inscription" data-i18n="cta.register">S'inscrire</a>
+        <a class="btn btn-ghost" href="classement.html" data-i18n="home.followlive">Suivre le classement live</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STAT STRIP ============ -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><div class="n">30 000 €+</div><div class="l" data-i18n="stat.prizes">de prix</div></div>
+      <div class="stat"><div class="n">9</div><div class="l" data-i18n="stat.rounds">rondes</div></div>
+      <div class="stat"><div class="n">3</div><div class="l" data-i18n="stat.tournaments">tournois</div></div>
+      <div class="stat"><div class="n">9 j.</div><div class="l" data-i18n="stat.days">de compétition</div></div>
+    </div>
+  </div>
+
+  <!-- ============ INTRO ============ -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.s1.eyebrow">Le rendez-vous de l'été</p>
+        <h2 data-i18n="home.s1.title">Un open international au cœur d'Aix-en-Provence</h2>
+        <p class="lead" data-i18n="home.s1.lead">Du 18 au 26 juillet 2026, le Pasino Grand Aix accueille neuf jours d'échecs de haut niveau. Tournoi mixte homologué FIDE, cadence longue, une ronde par jour à 14h30, et une grille de prix parmi les plus généreuses de la région.</p>
+      </div>
+      <div class="grid cols-3">
+        <div class="card">
+          <span class="tag" data-i18n="home.c1.tag">Cadence longue</span>
+          <h3 data-i18n="home.c1.h">1h40 / 40 coups</h3>
+          <p data-i18n="home.c1.p">Puis +30 min, avec un incrément de 30 s par coup dès le premier coup. Du jeu profond, sans zeitnot artificiel.</p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="home.c2.tag">Homologué FIDE</span>
+          <h3 data-i18n="home.c2.h">Comptant pour l'Elo</h3>
+          <p data-i18n="home.c2.p">Les trois tournois sont homologués FIDE. Elo pris en compte au 01/07/2026.</p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="home.c3.tag">Cadre d'exception</span>
+          <h3 data-i18n="home.c3.h">Pasino Grand Aix</h3>
+          <p data-i18n="home.c3.p">Buvette et restauration légère sur place, parking gratuit, à deux pas du centre d'Aix-en-Provence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOURNAMENTS TEASER ============ -->
+  <section class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="home.s2.eyebrow">Trois tournois</p>
+        <h2 data-i18n="home.s2.title">Une compétition pour chaque niveau</h2>
+      </div>
+      <div class="grid cols-3">
+        <div class="card">
+          <span class="tag" data-i18n="home.t1.tag">Tournoi mixte</span>
+          <h3>Masters +2100</h3>
+          <p data-i18n="home.t1.p">Le tournoi phare, ouvert aux joueurs classés au-dessus de 2100 Elo. Open homologué FIDE.</p>
+          <p class="muted"><span data-i18n="home.prize1st">1ᵉʳ prix : </span><b style="color:var(--gold-2)">8 000 €</b></p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="home.t2.tag">Accession</span>
+          <h3>Tournoi −2200</h3>
+          <p data-i18n="home.t2.p">Pour les joueurs en quête de progression, classés en dessous de 2200 Elo.</p>
+          <p class="muted"><span data-i18n="home.prize1st">1ᵉʳ prix : </span><b style="color:var(--gold-2)">800 €</b></p>
+        </div>
+        <div class="card">
+          <span class="tag" data-i18n="home.t3.tag">Jeunes &amp; espoirs</span>
+          <h3>Petits Zélos −1700</h3>
+          <p data-i18n="home.t3.p">Le tournoi des futurs talents, classés en dessous de 1700 Elo.</p>
+          <p class="muted"><span data-i18n="home.prize1st">1ᵉʳ prix : </span><b style="color:var(--gold-2)">250 €</b></p>
+        </div>
+      </div>
+      <div class="btn-row" style="margin-top:32px">
+        <a class="btn btn-ghost" href="tournois.html" data-i18n="home.t.cta">Détail des tournois &amp; règlement</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ LIVE TEASER ============ -->
+  <section>
+    <div class="wrap center">
+      <p class="eyebrow" data-i18n="home.live.eyebrow">Pendant l'événement</p>
+      <h2 data-i18n="home.live.title">Classement &amp; appariements en direct</h2>
+      <p class="lead" style="margin:0 auto 28px" data-i18n="home.live.lead">Suivez les résultats ronde après ronde, où que vous soyez. Classement, départages et appariements mis à jour quotidiennement.</p>
+      <a class="btn btn-gold" href="classement.html" data-i18n="home.live.cta">Voir le classement live</a>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="alt">
+    <div class="wrap center">
+      <p class="eyebrow" data-i18n="cta.limited">Places limitées</p>
+      <h2 data-i18n="home.cta.title">Rejoignez le Dole Open 2026</h2>
+      <p class="lead" style="margin:0 auto 28px" data-i18n="home.cta.lead">Inscription par e-mail. Tarif réduit jusqu'au 1ᵉʳ juillet 2026.</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-gold" href="infos.html#inscription" data-i18n="cta.register">S'inscrire</a>
+        <a class="btn btn-ghost" href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+          <p class="muted" style="margin-top:14px; max-width:36ch" data-i18n="foot.tagline">Tournoi international d'échecs homologué FIDE, organisé par L'Échiquier du Roy René.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.nav">Navigation</h4>
+          <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+          <a href="programme.html" data-i18n="nav.programme">Programme</a>
+          <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+          <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+          <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+        </div>
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <a href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a>
+          <a href="infos.html#lieu">Pasino Grand Aix</a>
+          <span class="muted" style="font-size:.9rem">21 av. de l'Europe<br>13090 Aix-en-Provence</span>
+        </div>
+      </div>
+      <p class="fine" data-i18n="foot.fine">© 2026 Dole Open International · L'Échiquier du Roy René. Tournois homologués FIDE. Elo au 01/07/2026.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

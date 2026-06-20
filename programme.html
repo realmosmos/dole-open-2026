@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programme — Dole Open International 2026</title>
+  <meta name="description" content="Programme du Dole Open 2026 : 9 rondes du 18 au 26 juillet, une ronde par jour à 14h30 au Pasino Grand Aix." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/i18n.js"></script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+      <nav class="links" id="nav">
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+        <a href="programme.html" aria-current="page" data-i18n="nav.programme">Programme</a>
+        <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+        <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+        <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="toggleLang()">EN</button>
+        <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section style="padding-bottom:24px">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="pr.eyebrow">Du 18 au 26 juillet 2026</p>
+      <h2 data-i18n="pr.title">Programme des 9 rondes</h2>
+      <p class="lead" data-i18n-html="pr.lead">Une ronde par jour, pas de double ronde. Début des parties chaque jour à <b style="color:var(--ink)">14h30</b>. Pointage via l'application du tournoi.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="grid cols-2">
+        <div>
+          <div class="timeline">
+            <div class="tl-item"><div class="t" data-i18n="pr.r1.d">Samedi 18 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 1 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r2.d">Dimanche 19 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 2 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r3.d">Lundi 20 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 3 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r4.d">Mardi 21 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 4 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r5.d">Mercredi 22 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 5 — <span data-i18n="pr.time">14h30</span></div></div>
+          </div>
+        </div>
+        <div>
+          <div class="timeline">
+            <div class="tl-item"><div class="t" data-i18n="pr.r6.d">Jeudi 23 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 6 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r7.d">Vendredi 24 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 7 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r8.d">Samedi 25 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 8 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item"><div class="t" data-i18n="pr.r9.d">Dimanche 26 juillet</div><div class="d"><span data-i18n="pr.round">Ronde</span> 9 — <span data-i18n="pr.time">14h30</span></div></div>
+            <div class="tl-item" style="padding-bottom:0"><div class="t" data-i18n="pr.award.day">Dimanche 26 juillet</div><div class="d" style="color:var(--gold)" data-i18n="pr.award">Remise des prix</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice" style="margin-top:40px" data-i18n-html="pr.byes">
+        <b>Byes :</b> Masters +2100 — 1 bye possible avant la 5ᵉ ronde · Accession &amp; Petits Zélos — 2 byes possibles avant la 6ᵉ ronde. À demander à l'arbitrage.
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap center">
+      <p class="eyebrow" data-i18n="pr.live.eyebrow">Pendant le tournoi</p>
+      <h2 data-i18n="pr.live.title">Résultats ronde par ronde</h2>
+      <p class="lead" style="margin:0 auto 28px" data-i18n="pr.live.lead">Classement et appariements mis à jour après chaque ronde.</p>
+      <a class="btn btn-gold" href="classement.html" data-i18n="pr.live.cta">Voir le classement live</a>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+          <p class="muted" style="margin-top:14px; max-width:36ch" data-i18n="foot.tagline">Tournoi international d'échecs homologué FIDE, organisé par L'Échiquier du Roy René.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.nav">Navigation</h4>
+          <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+          <a href="programme.html" data-i18n="nav.programme">Programme</a>
+          <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+          <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+          <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+        </div>
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <a href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a>
+          <span class="muted" style="font-size:.9rem">Pasino Grand Aix<br>21 av. de l'Europe<br>13090 Aix-en-Provence</span>
+        </div>
+      </div>
+      <p class="fine" data-i18n="foot.fine">© 2026 Dole Open International · L'Échiquier du Roy René. Tournois homologués FIDE. Elo au 01/07/2026.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

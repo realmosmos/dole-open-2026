@@ -1,0 +1,54 @@
+{
+  "demo": false,
+  "lastUpdate": "",
+  "tournaments": [
+    {
+      "id": "masters",
+      "name": "Masters +2100",
+      "players": [],
+      "rounds": [
+        { "number": 1, "date": "2026-07-18", "games": [] },
+        { "number": 2, "date": "2026-07-19", "games": [] },
+        { "number": 3, "date": "2026-07-20", "games": [] },
+        { "number": 4, "date": "2026-07-21", "games": [] },
+        { "number": 5, "date": "2026-07-22", "games": [] },
+        { "number": 6, "date": "2026-07-23", "games": [] },
+        { "number": 7, "date": "2026-07-24", "games": [] },
+        { "number": 8, "date": "2026-07-25", "games": [] },
+        { "number": 9, "date": "2026-07-26", "games": [] }
+      ]
+    },
+    {
+      "id": "accession",
+      "name": "Accession −2200",
+      "players": [],
+      "rounds": [
+        { "number": 1, "date": "2026-07-18", "games": [] },
+        { "number": 2, "date": "2026-07-19", "games": [] },
+        { "number": 3, "date": "2026-07-20", "games": [] },
+        { "number": 4, "date": "2026-07-21", "games": [] },
+        { "number": 5, "date": "2026-07-22", "games": [] },
+        { "number": 6, "date": "2026-07-23", "games": [] },
+        { "number": 7, "date": "2026-07-24", "games": [] },
+        { "number": 8, "date": "2026-07-25", "games": [] },
+        { "number": 9, "date": "2026-07-26", "games": [] }
+      ]
+    },
+    {
+      "id": "zelos",
+      "name": "Petits Zélos −1700",
+      "players": [],
+      "rounds": [
+        { "number": 1, "date": "2026-07-18", "games": [] },
+        { "number": 2, "date": "2026-07-19", "games": [] },
+        { "number": 3, "date": "2026-07-20", "games": [] },
+        { "number": 4, "date": "2026-07-21", "games": [] },
+        { "number": 5, "date": "2026-07-22", "games": [] },
+        { "number": 6, "date": "2026-07-23", "games": [] },
+        { "number": 7, "date": "2026-07-24", "games": [] },
+        { "number": 8, "date": "2026-07-25", "games": [] },
+        { "number": 9, "date": "2026-07-26", "games": [] }
+      ]
+    }
+  ]
+}

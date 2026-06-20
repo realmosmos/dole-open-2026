@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classement live — Dole Open International 2026</title>
+  <meta name="description" content="Classement et appariements en direct du Dole Open 2026, mis à jour ronde après ronde." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="js/i18n.js"></script>
+</head>
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+      <nav class="links" id="nav">
+        <a href="index.html" data-i18n="nav.home">Accueil</a>
+        <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+        <a href="programme.html" data-i18n="nav.programme">Programme</a>
+        <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+        <a href="classement.html" aria-current="page" data-i18n="nav.classement">Classement live</a>
+        <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-toggle" onclick="toggleLang()">EN</button>
+        <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section style="padding-bottom:24px">
+    <div class="wrap">
+      <p class="eyebrow" data-i18n="cl.eyebrow">En direct</p>
+      <h2 data-i18n="cl.title">Classement &amp; appariements</h2>
+      <p class="lead" id="liveSub"></p>
+
+      <!-- tournament selector -->
+      <div class="seg" id="tournamentSeg" style="margin-top:24px"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div id="demoNotice" class="notice" style="display:none" data-i18n-html="cl.demo"></div>
+
+      <!-- STANDINGS -->
+      <h3 style="margin-bottom:16px" data-i18n="cl.general">Classement général</h3>
+      <div class="table-wrap">
+        <table id="standingsTable">
+          <thead>
+            <tr>
+              <th class="num">#</th>
+              <th data-i18n="jo.th.name">Joueur</th>
+              <th class="num" data-i18n="jo.th.elo">Elo</th>
+              <th class="num" data-i18n="jo.th.fed">Féd.</th>
+              <th class="num">Pts</th>
+              <th class="num">Bucholz</th>
+              <th class="num" data-i18n="cl.th.played">J.</th>
+            </tr>
+          </thead>
+          <tbody id="standingsBody"></tbody>
+        </table>
+      </div>
+
+      <!-- PAIRINGS -->
+      <h3 style="margin:48px 0 4px" data-i18n="cl.pairings">Appariements &amp; résultats</h3>
+      <div class="round-tabs" id="roundTabs"></div>
+      <div class="pairing-board" id="pairingBoard"></div>
+
+      <p class="muted" style="margin-top:24px; font-size:.86rem" id="lastUpdate"></p>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <a class="brand" href="index.html"><span class="mark"></span><b>DOLE&nbsp;OPEN</b>&nbsp;<span>2026</span></a>
+          <p class="muted" style="margin-top:14px; max-width:36ch" data-i18n="foot.tagline">Tournoi international d'échecs homologué FIDE, organisé par L'Échiquier du Roy René.</p>
+        </div>
+        <div>
+          <h4 data-i18n="foot.nav">Navigation</h4>
+          <a href="tournois.html" data-i18n="nav.tournois">Tournois</a>
+          <a href="programme.html" data-i18n="nav.programme">Programme</a>
+          <a href="joueurs.html" data-i18n="nav.joueurs">Joueurs</a>
+          <a href="classement.html" data-i18n="nav.classement">Classement live</a>
+          <a href="infos.html" data-i18n="nav.infos">Infos &amp; prix</a>
+        </div>
+        <div>
+          <h4 data-i18n="foot.contact">Contact</h4>
+          <a href="mailto:doleopen2026@gmail.com">doleopen2026@gmail.com</a>
+          <span class="muted" style="font-size:.9rem">Pasino Grand Aix<br>21 av. de l'Europe<br>13090 Aix-en-Provence</span>
+        </div>
+      </div>
+      <p class="fine" data-i18n="foot.fine">© 2026 Dole Open International · L'Échiquier du Roy René. Tournois homologués FIDE. Elo au 01/07/2026.</p>
+    </div>
+  </footer>
+
+  <script src="js/standings.js"></script>
+</body>
+</html>
